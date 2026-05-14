@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VΛLT — Dress Like a Threat</title>
+  <meta name="description" content="VΛLT — Dark-luxury streetwear for the new generation. Shop oversized tees, bootcut jeans, Y2K sunglasses & more." />
+  <meta name="keywords" content="dark streetwear, minimal fashion, cold aesthetic, Gen-Z luxury, VALT clothing India" />
+  <meta property="og:title" content="VΛLT — Dress Like a Threat" />
+  <meta property="og:description" content="Dark-luxury streetwear for the relentless generation." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loader" class="loader">
+  <div class="loader-inner">
+    <span class="loader-brand">VΛLT</span>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+</div>
+
+<!-- TOAST CONTAINER -->
+<div id="toast-container" class="toast-container"></div>
+
+<!-- WHATSAPP BUTTON -->
+<a href="https://wa.me/919999999999?text=Hi%20VΛLT!%20I%20want%20to%20know%20more%20about%20your%20products." target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- NAVBAR -->
+<nav id="navbar" class="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">VΛLT</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#shop" class="nav-link">Shop</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="icon-btn search-toggle" id="search-toggle" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <button class="icon-btn theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="icon-btn cart-btn" id="cart-toggle" aria-label="Cart">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <!-- Search Bar -->
+  <div class="search-bar" id="search-bar">
+    <input type="text" id="search-input" placeholder="Search products..." autocomplete="off" />
+    <button class="search-close" id="search-close">✕</button>
+  </div>
+</nav>
+
+<!-- ======================== HOME PAGE ======================== -->
+<section id="home">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-gradient"></div>
+      <div class="hero-noise"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag fade-up">SS '25 DROP</div>
+      <h1 class="hero-title fade-up">
+        <span class="line">DRESS LIKE</span>
+        <span class="line accent">A THREAT.</span>
+      </h1>
+      <p class="hero-sub fade-up">Cold fits for a warmer world. Minimal. Dark. Intentional.</p>
+      <div class="hero-actions fade-up">
+        <a href="#shop" class="btn btn-primary">Shop Now</a>
+        <a href="#about" class="btn btn-ghost">Our Story</a>
+      </div>
+      <div class="hero-stats fade-up">
+        <div class="stat"><span class="stat-num" data-target="12000">0</span><span class="stat-label">Happy Customers</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="80">0</span><span class="stat-label">Styles Available</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="4">0</span><span class="stat-label">Years of Drip</span></div>
+      </div>
+    </div>
+    <div class="hero-image fade-right">
+      <div class="hero-img-wrap">
+        <div class="hero-img-placeholder">
+          <div class="hero-img-inner">
+            <span class="hero-img-text">STREET<br>STYLE</span>
+            <div class="hero-badge">NEW</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee">
+      <span>COLD BY DESIGN</span><span>★</span>
+      <span>MINIMAL ALWAYS</span><span>★</span>
+      <span>DARK CULTURE</span><span>★</span>
+      <span>NO NOISE</span><span>★</span>
+      <span>DRESS DIFFERENT</span><span>★</span>
+      <span>BUILT FOR SILENCE</span><span>★</span>
+      <span>COLD BY DESIGN</span><span>★</span>
+      <span>MINIMAL ALWAYS</span><span>★</span>
+      <span>DARK CULTURE</span><span>★</span>
+      <span>NO NOISE</span><span>★</span>
+      <span>DRESS DIFFERENT</span><span>★</span>
+      <span>BUILT FOR SILENCE</span><span>★</span>
+    </div>
+  </div>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="section featured-section" id="shop">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">SELECTED DROPS</span>
+        <h2 class="section-title">Featured Drops</h2>
+        <p class="section-sub">Curated drops. Every piece earns its place.</p>
+      </div>
+
+      <!-- FILTERS -->
+      <div class="filters">
+        <div class="filter-btns">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="tshirts">T-Shirts</button>
+          <button class="filter-btn" data-filter="jeans">Jeans</button>
+          <button class="filter-btn" data-filter="jackets">Jackets</button>
+          <button class="filter-btn" data-filter="accessories">Accessories</button>
+        </div>
+        <div class="sort-wrap">
+          <select class="sort-select" id="sort-select">
+            <option value="default">Sort By</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="popular">Most Popular</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- PRODUCT GRID -->
+      <div class="product-grid" id="product-grid">
+        <!-- Products injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- TRENDING NOW -->
+  <section class="section trending-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">HOT RIGHT NOW</span>
+        <h2 class="section-title">Trending Now</h2>
+      </div>
+      <div class="trending-grid" id="trending-grid">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PARALLAX BANNER -->
+  <div class="parallax-banner" id="parallax-banner">
+    <div class="parallax-content">
+      <p class="parallax-text">SILENCE IS</p>
+      <p class="parallax-text accent">THE LOUDEST FLEX.</p>
+      <a href="#shop" class="btn btn-white">Explore Collection</a>
+    </div>
+  </div>
+
+  <!-- ABOUT SECTION -->
+  <section class="section about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <div class="about-img-main">
+          <div class="about-img-placeholder">
+            <span>VΛLT<br>STORY</span>
+          </div>
+        </div>
+        <div class="about-img-accent">
+          <div class="about-accent-placeholder">
+            <span>EST.<br>2021</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-tag">THE VAULT</span>
+        <h2 class="section-title">Born in the Dark.<br>Built for the Relentless.</h2>
+        <p>VΛLT started as a dream – a crew with one obsession — making clothes that feel like a statement without saying a word. We stripped away the noise, the logos, the hype. What remained was pure form.</p>
+        <p>Today, VΛLT is more than clothing. It's a movement for every young person who refuses to be ordinary. From oversized tees to Y2K shades, every piece is designed to help you own your space.</p>
+        <div class="about-values">
+          <div class="value-item"><span class="value-icon">⚡</span><span>Cold by design</span></div>
+          <div class="value-item"><span class="value-icon">💸</span><span>Always affordable</span></div>
+          <div class="value-item"><span class="value-icon">🌏</span><span>Made in India</span></div>
+        </div>
+        <a href="https://instagram.com/valtofficial" target="_blank" class="btn btn-primary">Find Us on Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">REAL VOICES</span>
+        <h2 class="section-title">The VΛLT Fam Speaks</h2>
+      </div>
+      <div class="testimonial-track" id="testimonial-track">
+        <!-- Injected by JS -->
+      </div>
+      <div class="testimonial-dots" id="testimonial-dots"></div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM FEED -->
+  <section class="section insta-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">@VΛLTCLOTHING</span>
+        <h2 class="section-title">Tag Us. Get Seen.</h2>
+        <p class="section-sub">Use <strong>#VΛLTDRIP</strong> on Instagram to get featured on our page.</p>
+      </div>
+      <div class="insta-grid" id="insta-grid">
+        <!-- Injected by JS -->
+      </div>
+      <div style="text-align:center; margin-top:2.5rem;">
+        <a href="https://instagram.com/valtofficial" target="_blank" class="btn btn-outline">Open Instagram →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div class="newsletter-text">
+          <h2>First Access. Always.</h2>
+          <p>Join the VΛLT insider list for exclusive drops, early access & member-only deals.</p>
+        </div>
+        <div class="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="your@email.com" />
+          <button class="btn btn-primary" id="newsletter-btn">Subscribe</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</section>
+<!-- END HOME -->
+
+<!-- CONTACT PAGE -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">REACH OUT</span>
+      <h2 class="section-title">Let's Talk.</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <span class="contact-icon">📍</span>
+          <div>
+            <strong>Address</strong>
+            <p>Mumbai, Maharashtra, India</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📧</span>
+          <div>
+            <strong>Email</strong>
+            <p>hello@valtofficial.com</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📱</span>
+          <div>
+            <strong>WhatsApp</strong>
+            <p>+91 99999 99999</p>
+          </div>
+        </div>
+        <div class="contact-socials">
+          <a href="https://instagram.com" target="_blank" class="social-link">Instagram</a>
+          <a href="https://twitter.com" target="_blank" class="social-link">Twitter / X</a>
+          <a href="https://youtube.com" target="_blank" class="social-link">YouTube</a>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <input type="text" placeholder="Subject" />
+        <textarea placeholder="Your Message..." rows="5" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">VΛLT</div>
+        <p>Bold streetwear for the fearless generation. Dressed in silence. Built in darkness.</p>
+        <div class="footer-social">
+          <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://youtube.com" target="_blank" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#shop">Oversized Tees</a></li>
+          <li><a href="#shop">Bootcut Jeans</a></li>
+          <li><a href="#shop">Jackets</a></li>
+          <li><a href="#shop">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Return Policy</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 VΛLT. All rights reserved. Made with obsession in India.</p>
+      <p>Engineered for the dark. Built to last.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="cart-overlay" id="cart-overlay"></div>
+<aside class="cart-drawer" id="cart-drawer">
+  <div class="cart-header">
+    <h3>Your Cart</h3>
+    <button class="cart-close" id="cart-close">✕</button>
+  </div>
+  <div class="cart-items" id="cart-items">
+    <div class="cart-empty" id="cart-empty">
+      <span>🛒</span>
+      <p>Your cart is empty.</p>
+      <a href="#shop" class="btn btn-primary" id="shop-link">Start Shopping</a>
+    </div>
+  </div>
+  <div class="cart-footer" id="cart-footer" style="display:none;">
+    <div class="cart-subtotal">
+      <span>Subtotal</span>
+      <span id="cart-total">₹0</span>
+    </div>
+    <button class="btn btn-primary w-full" id="checkout-btn">Proceed to Checkout</button>
+    <p class="cart-note">Free shipping on orders above ₹999</p>
+  </div>
+</aside>
+
+<!-- PRODUCT MODAL -->
+<div class="modal-overlay" id="modal-overlay"></div>
+<div class="product-modal" id="product-modal">
+  <button class="modal-close" id="modal-close">✕</button>
+  <div class="modal-content" id="modal-content">
+    <!-- Injected by JS -->
+  </div>
+</div>
+
+<!-- CHECKOUT MODAL — MULTI-STEP PAYMENT -->
+<div class="checkout-modal" id="checkout-modal">
+  <div class="checkout-inner">
+
+    <!-- Close -->
+    <button class="modal-close checkout-x" id="checkout-close">✕</button>
+
+    <!-- Steps Header -->
+    <div class="co-steps">
+      <div class="co-step active" data-step="1">
+        <div class="co-step-num">1</div>
+        <span>Delivery</span>
+      </div>
+      <div class="co-step-line"></div>
+      <div class="co-step" data-step="2">
+        <div class="co-step-num">2</div>
+        <span>Payment</span>
+      </div>
+      <div class="co-step-line"></div>
+      <div class="co-step" data-step="3">
+        <div class="co-step-num">3</div>
+        <span>Confirm</span>
+      </div>
+    </div>
+
+    <div class="co-body">
+
+      <!-- LEFT: Steps Content -->
+      <div class="co-left">
+
+        <!-- STEP 1: Delivery -->
+        <div class="co-panel active" id="co-step-1">
+          <h2 class="co-title">Delivery Details</h2>
+          <div class="co-form" id="delivery-form">
+            <div class="co-row-2">
+              <div class="co-field">
+                <label>Full Name *</label>
+                <input type="text" id="d-name" placeholder="Arjun Sharma" />
+              </div>
+              <div class="co-field">
+                <label>Phone *</label>
+                <input type="tel" id="d-phone" placeholder="+91 98765 43210" />
+              </div>
+            </div>
+            <div class="co-field">
+              <label>Email *</label>
+              <input type="email" id="d-email" placeholder="you@email.com" />
+            </div>
+            <div class="co-field">
+              <label>Address Line 1 *</label>
+              <input type="text" id="d-addr1" placeholder="Flat / House No., Street Name" />
+            </div>
+            <div class="co-field">
+              <label>Address Line 2</label>
+              <input type="text" id="d-addr2" placeholder="Landmark, Area" />
+            </div>
+            <div class="co-row-3">
+              <div class="co-field">
+                <label>City *</label>
+                <input type="text" id="d-city" placeholder="Mumbai" />
+              </div>
+              <div class="co-field">
+                <label>State *</label>
+                <select id="d-state">
+                  <option value="">Select State</option>
+                  <option>Maharashtra</option><option>Delhi</option><option>Karnataka</option>
+                  <option>Tamil Nadu</option><option>Telangana</option><option>Gujarat</option>
+                  <option>Rajasthan</option><option>West Bengal</option><option>Kerala</option>
+                  <option>Uttar Pradesh</option><option>Punjab</option><option>Haryana</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="co-field">
+                <label>PIN Code *</label>
+                <input type="text" id="d-pin" placeholder="400001" maxlength="6" />
+              </div>
+            </div>
+          </div>
+          <div class="co-actions">
+            <span></span>
+            <button class="btn btn-primary" onclick="goToStep(2)">Continue to Payment →</button>
+          </div>
+        </div>
+
+        <!-- STEP 2: Payment -->
+        <div class="co-panel" id="co-step-2">
+          <h2 class="co-title">Choose Payment</h2>
+
+          <!-- Payment Method Tabs -->
+          <div class="pay-methods">
+            <button class="pay-method-tab active" data-method="upi" onclick="selectPayMethod('upi', this)">
+              <span class="pay-icon">📱</span>
+              <span>UPI</span>
+            </button>
+            <button class="pay-method-tab" data-method="card" onclick="selectPayMethod('card', this)">
+              <span class="pay-icon">💳</span>
+              <span>Card</span>
+            </button>
+            <button class="pay-method-tab" data-method="netbanking" onclick="selectPayMethod('netbanking', this)">
+              <span class="pay-icon">🏦</span>
+              <span>Net Banking</span>
+            </button>
+            <button class="pay-method-tab" data-method="wallet" onclick="selectPayMethod('wallet', this)">
+              <span class="pay-icon">👛</span>
+              <span>Wallets</span>
+            </button>
+            <button class="pay-method-tab" data-method="cod" onclick="selectPayMethod('cod', this)">
+              <span class="pay-icon">📦</span>
+              <span>COD</span>
+            </button>
+          </div>
+
+          <!-- UPI PANEL -->
+          <div class="pay-panel active" id="pay-upi">
+            <div class="upi-apps">
+              <button class="upi-app-btn active" onclick="selectUpiApp(this, 'gpay')">
+                <span class="upi-logo gpay-logo">G</span>
+                <span>Google Pay</span>
+              </button>
+              <button class="upi-app-btn" onclick="selectUpiApp(this, 'phonepe')">
+                <span class="upi-logo phonepe-logo">P</span>
+                <span>PhonePe</span>
+              </button>
+              <button class="upi-app-btn" onclick="selectUpiApp(this, 'paytm')">
+                <span class="upi-logo paytm-logo">Pt</span>
+                <span>Paytm</span>
+              </button>
+              <button class="upi-app-btn" onclick="selectUpiApp(this, 'bhim')">
+                <span class="upi-logo bhim-logo">B</span>
+                <span>BHIM</span>
+              </button>
+            </div>
+            <div class="upi-divider"><span>OR</span></div>
+            <div class="co-field">
+              <label>Enter UPI ID</label>
+              <div class="upi-id-wrap">
+                <input type="text" id="upi-id" placeholder="yourname@upi" />
+                <button class="btn btn-sm verify-btn" id="verify-upi-btn" onclick="verifyUPI()">Verify</button>
+              </div>
+              <span class="upi-verify-status" id="upi-verify-status"></span>
+            </div>
+            <div class="pay-secure-note">
+              <span>🔒</span> Payments secured by 256-bit SSL encryption
+            </div>
+          </div>
+
+          <!-- CARD PANEL -->
+          <div class="pay-panel" id="pay-card">
+            <div class="card-preview" id="card-preview">
+              <div class="card-preview-inner" id="card-flip">
+                <div class="card-front">
+                  <div class="card-chip">
+                    <div class="chip-line"></div><div class="chip-line"></div>
+                    <div class="chip-line vertical"></div><div class="chip-line vertical"></div>
+                  </div>
+                  <div class="card-number-display" id="card-num-display">•••• •••• •••• ••••</div>
+                  <div class="card-front-bottom">
+                    <div>
+                      <div class="card-label">CARD HOLDER</div>
+                      <div class="card-value" id="card-name-display">YOUR NAME</div>
+                    </div>
+                    <div>
+                      <div class="card-label">EXPIRES</div>
+                      <div class="card-value" id="card-exp-display">MM/YY</div>
+                    </div>
+                    <div class="card-brand-logo" id="card-brand-logo">VISA</div>
+                  </div>
+                </div>
+                <div class="card-back">
+                  <div class="card-stripe"></div>
+                  <div class="card-cvv-area">
+                    <div class="card-cvv-label">CVV</div>
+                    <div class="card-cvv-box" id="card-cvv-display">•••</div>
+                  </div>
+                  <div class="card-back-logo">VΛLT</div>
+                </div>
+              </div>
+            </div>
+            <div class="co-form card-form">
+              <div class="co-field">
+                <label>Card Number *</label>
+                <div class="card-input-wrap">
+                  <input type="text" id="card-number" placeholder="1234 5678 9012 3456" maxlength="19" oninput="formatCardNumber(this)" onfocus="flipCard(false)" />
+                  <span class="card-type-icon" id="card-type-icon"></span>
+                </div>
+              </div>
+              <div class="co-field">
+                <label>Cardholder Name *</label>
+                <input type="text" id="card-name" placeholder="As on card" oninput="updateCardDisplay()" onfocus="flipCard(false)" />
+              </div>
+              <div class="co-row-2">
+                <div class="co-field">
+                  <label>Expiry Date *</label>
+                  <input type="text" id="card-expiry" placeholder="MM / YY" maxlength="7" oninput="formatExpiry(this)" onfocus="flipCard(false)" />
+                </div>
+                <div class="co-field">
+                  <label>CVV *</label>
+                  <div class="cvv-wrap">
+                    <input type="password" id="card-cvv" placeholder="•••" maxlength="4" oninput="updateCVVDisplay()" onfocus="flipCard(true)" onblur="flipCard(false)" />
+                    <span class="cvv-hint" title="3 digits on back of card">?</span>
+                  </div>
+                </div>
+              </div>
+              <label class="save-card-label">
+                <input type="checkbox" id="save-card" /> Save card for future purchases
+              </label>
+            </div>
+            <div class="accepted-cards">
+              <span>Accepted:</span>
+              <span class="card-badge visa">VISA</span>
+              <span class="card-badge master">MC</span>
+              <span class="card-badge rupay">RuPay</span>
+              <span class="card-badge amex">AMEX</span>
+            </div>
+            <div class="pay-secure-note"><span>🔒</span> 3D Secure authentication enabled</div>
+          </div>
+
+          <!-- NET BANKING PANEL -->
+          <div class="pay-panel" id="pay-netbanking">
+            <div class="nb-popular-label">Popular Banks</div>
+            <div class="nb-banks">
+              <button class="nb-bank" onclick="selectBank(this)"><span class="nb-icon">🏛️</span><span>SBI</span></button>
+              <button class="nb-bank" onclick="selectBank(this)"><span class="nb-icon">🔵</span><span>HDFC</span></button>
+              <button class="nb-bank" onclick="selectBank(this)"><span class="nb-icon">🔴</span><span>ICICI</span></button>
+              <button class="nb-bank" onclick="selectBank(this)"><span class="nb-icon">🟠</span><span>Axis</span></button>
+              <button class="nb-bank" onclick="selectBank(this)"><span class="nb-icon">🟣</span><span>Kotak</span></button>
+              <button class="nb-bank" onclick="selectBank(this)"><span class="nb-icon">🟡</span><span>PNB</span></button>
+            </div>
+            <div class="co-field" style="margin-top:1.25rem;">
+              <label>Or select your bank</label>
+              <select id="nb-select">
+                <option value="">-- Choose Bank --</option>
+                <option>State Bank of India</option><option>HDFC Bank</option>
+                <option>ICICI Bank</option><option>Axis Bank</option>
+                <option>Kotak Mahindra Bank</option><option>Punjab National Bank</option>
+                <option>Bank of Baroda</option><option>Canara Bank</option>
+                <option>Union Bank of India</option><option>Yes Bank</option>
+                <option>IndusInd Bank</option><option>IDFC First Bank</option>
+              </select>
+            </div>
+            <div class="pay-secure-note"><span>🔒</span> You will be redirected to your bank's secure login page</div>
+          </div>
+
+          <!-- WALLETS PANEL -->
+          <div class="pay-panel" id="pay-wallet">
+            <div class="wallet-grid">
+              <button class="wallet-btn active" onclick="selectWallet(this)">
+                <span class="wallet-icon">🔵</span>
+                <span>Paytm Wallet</span>
+                <span class="wallet-bal">₹0 bal.</span>
+              </button>
+              <button class="wallet-btn" onclick="selectWallet(this)">
+                <span class="wallet-icon">🟣</span>
+                <span>Amazon Pay</span>
+                <span class="wallet-bal">Check balance</span>
+              </button>
+              <button class="wallet-btn" onclick="selectWallet(this)">
+                <span class="wallet-icon">🟠</span>
+                <span>MobiKwik</span>
+                <span class="wallet-bal">Check balance</span>
+              </button>
+              <button class="wallet-btn" onclick="selectWallet(this)">
+                <span class="wallet-icon">🟢</span>
+                <span>Freecharge</span>
+                <span class="wallet-bal">Check balance</span>
+              </button>
+            </div>
+            <div class="pay-secure-note"><span>🔒</span> Login to your wallet will be required</div>
+          </div>
+
+          <!-- COD PANEL -->
+          <div class="pay-panel" id="pay-cod">
+            <div class="cod-info">
+              <div class="cod-icon">📦</div>
+              <h3>Cash on Delivery</h3>
+              <p>Pay in cash when your order arrives at your doorstep. Available on orders up to ₹5,000.</p>
+              <ul class="cod-points">
+                <li>✓ No advance payment needed</li>
+                <li>✓ Pay when you receive</li>
+                <li>✓ Accepted in most pincodes</li>
+                <li>⚠ ₹49 COD handling fee applies</li>
+              </ul>
+            </div>
+            <div class="pay-secure-note"><span>📍</span> Available for your delivery location</div>
+          </div>
+
+          <div class="co-actions">
+            <button class="btn btn-ghost" onclick="goToStep(1)">← Back</button>
+            <button class="btn btn-primary" onclick="goToStep(3)" id="pay-proceed-btn">Review Order →</button>
+          </div>
+        </div>
+
+        <!-- STEP 3: Confirm -->
+        <div class="co-panel" id="co-step-3">
+          <h2 class="co-title">Review & Place Order</h2>
+          <div class="confirm-section">
+            <div class="confirm-block" id="confirm-address">
+              <!-- Injected by JS -->
+            </div>
+            <div class="confirm-block" id="confirm-payment">
+              <!-- Injected by JS -->
+            </div>
+          </div>
+          <div class="confirm-terms">
+            <label class="terms-label">
+              <input type="checkbox" id="terms-check" />
+              I agree to the <a href="#" onclick="return false">Terms & Conditions</a> and <a href="#" onclick="return false">Privacy Policy</a>
+            </label>
+          </div>
+          <div class="co-actions">
+            <button class="btn btn-ghost" onclick="goToStep(2)">← Back</button>
+            <button class="btn btn-primary pay-now-btn" id="place-order-btn" onclick="placeOrder()">
+              <span class="lock-icon">🔒</span> Pay Now
+            </button>
+          </div>
+          <!-- Processing Overlay -->
+          <div class="processing-overlay" id="processing-overlay" style="display:none;">
+            <div class="processing-inner">
+              <div class="processing-spinner"></div>
+              <p class="processing-text" id="processing-text">Processing your payment...</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: Order Summary (sticky) -->
+      <div class="co-right">
+        <div class="co-summary-card">
+          <div class="co-summary-title">Order Summary</div>
+          <div id="co-summary-items" class="co-summary-items">
+            <!-- Injected by JS -->
+          </div>
+          <div class="co-summary-divider"></div>
+          <div class="co-summary-row"><span>Subtotal</span><span id="co-sub">₹0</span></div>
+          <div class="co-summary-row"><span>Shipping</span><span id="co-ship" class="free-ship">FREE</span></div>
+          <div class="co-summary-row discount-row" id="co-discount-row" style="display:none;"><span>Discount</span><span id="co-discount" style="color:var(--accent);">-₹0</span></div>
+          <div class="co-summary-divider"></div>
+          <div class="co-summary-row total-row"><span>Total</span><span id="co-total">₹0</span></div>
+          <!-- Coupon -->
+          <div class="coupon-wrap">
+            <input type="text" id="coupon-input" placeholder="Enter coupon code" />
+            <button class="btn btn-sm btn-outline" onclick="applyCoupon()">Apply</button>
+          </div>
+          <div class="coupon-status" id="coupon-status"></div>
+          <!-- Trust badges -->
+          <div class="trust-badges">
+            <div class="trust-badge"><span>🔒</span><span>Secure</span></div>
+            <div class="trust-badge"><span>🚚</span><span>Fast Delivery</span></div>
+            <div class="trust-badge"><span>↩️</span><span>Easy Returns</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /co-body -->
+
+    <!-- SUCCESS SCREEN -->
+    <div class="order-success" id="order-success" style="display:none;">
+      <div class="success-anim">
+        <div class="success-circle">
+          <div class="success-check">✓</div>
+        </div>
+      </div>
+      <h2>Order Placed! 🎉</h2>
+      <p>Thank you for shopping with <strong>VΛLT</strong>! Your order is confirmed and will be delivered in 3–5 business days.</p>
+      <div class="order-id-box">Order ID: <strong id="order-id-val"></strong></div>
+      <p class="success-email-note">A confirmation has been sent to your email.</p>
+      <button class="btn btn-primary" onclick="closeCheckout()">Continue Shopping</button>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
